@@ -1,1 +1,1 @@
-[Flash layout](FlashLayout)
+[Flash layout](Flash-Layout)
