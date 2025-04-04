@@ -12,8 +12,8 @@
 | -    | 0x06C000 | 0x07BFFF | Backup of DMR contacts
 | 0x94 | 0x07C000 | 0x07EFFF | DMR [groups](Groups) |
 | -    | 0x07F000 | 0x081FFF | Backup of DMR [groups](Groups) |
-| 0x95 | 0x082000 | 0x084FFF | DMR keys |
-| -    | 0x085000 | 0x087FFF | Backup of DMR keys |
+| 0x95 | 0x082000 | 0x084FFF | DMR [keys](Keys) |
+| -    | 0x085000 | 0x087FFF | Backup of DMR [keys](Keys) |
 | 0x96 | 0x088000 | 0x093FFF | DMR call log |
 | 0x97 | 0x094000 | 0x094FFF | DMR SMS defaults |
 | -    | 0x095000 | 0x0B4FFF | DMR SMS drafts |
