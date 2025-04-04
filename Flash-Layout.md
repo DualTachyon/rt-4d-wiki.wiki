@@ -6,8 +6,8 @@
 | -    | 0x003000 | 0x003FFF | Backup of settings |
 | 0x91 | 0x004000 | 0x00FFFF | [Channels](Channels) |
 | -    | 0x010000 | 0x01BFFF | Backup of [channels](Channels) |
-| 0x92 | 0x01C000 | 0x03BFFF | Zones |
-| -    | 0x03C000 | 0x05BFFF | Backup of zones |
+| 0x92 | 0x01C000 | 0x03BFFF | [Zones](Zones) |
+| -    | 0x03C000 | 0x05BFFF | Backup of [zones](Zones) |
 | 0x93 | 0x05C000 | 0x06BFFF | DMR Contacts |
 | -    | 0x06C000 | 0x07BFFF | Backup of DMR contacts
 | 0x94 | 0x07C000 | 0x07EFFF | DMR [groups](Groups) |
