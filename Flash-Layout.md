@@ -10,8 +10,8 @@
 | -    | 0x03C000 | 0x05BFFF | Backup of zones |
 | 0x93 | 0x05C000 | 0x06BFFF | DMR Contacts |
 | -    | 0x06C000 | 0x07BFFF | Backup of DMR contacts
-| 0x94 | 0x07C000 | 0x07EFFF | DMR groups |
-| -    | 0x07F000 | 0x081FFF | Backup of DMR groups |
+| 0x94 | 0x07C000 | 0x07EFFF | DMR [groups](Groups) |
+| -    | 0x07F000 | 0x081FFF | Backup of DMR [groups](Groups) |
 | 0x95 | 0x082000 | 0x084FFF | DMR keys |
 | -    | 0x085000 | 0x087FFF | Backup of DMR keys |
 | 0x96 | 0x088000 | 0x093FFF | DMR call log |
