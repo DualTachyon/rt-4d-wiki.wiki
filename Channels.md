@@ -1,4 +1,4 @@
-The channel bank contains 2000 entries. Each entry has the following format:
+The channel bank contains 1024 entries. Each entry has the following format:
 
 <h1>Header</h1>
 
