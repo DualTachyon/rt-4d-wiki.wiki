@@ -4,8 +4,8 @@
 | -    | 0x001000 | 0x001FFF | Backup of calibration data |
 | 0x90 | 0x002000 | 0x002FFF | Settings |
 | -    | 0x003000 | 0x003FFF | Backup of settings |
-| 0x91 | 0x004000 | 0x00FFFF | Channels |
-| -    | 0x010000 | 0x01BFFF | Backup of channels |
+| 0x91 | 0x004000 | 0x00FFFF | [Channels](Channels) |
+| -    | 0x010000 | 0x01BFFF | Backup of [channels](Channels) |
 | 0x92 | 0x01C000 | 0x03BFFF | Zones |
 | -    | 0x03C000 | 0x05BFFF | Backup of zones |
 | 0x93 | 0x05C000 | 0x06BFFF | DMR Contacts |
